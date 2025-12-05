@@ -1,0 +1,31 @@
+name: multi_game_app
+description: A Flutter app with multiple mini-games
+publish_to: 'none' # prevents accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Commonly used icon set
+  cupertino_icons: ^1.0.2
+
+  # For saving high scores or settings locally
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/puzzle.png
+    - assets/images/memory.png
+    - assets/images/trivia.png
+
